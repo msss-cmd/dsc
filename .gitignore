@@ -1,0 +1,82 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# testing
+coverage
+
+# next.js
+.next/
+out/
+
+# production
+build
+dist
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# turbo
+.turbo
+
+# docker
+docker-compose.override.yml
+_ARCHIVE_docker/
+
+# credentials
+CREDENTIALS.md
+.env.production
+# Additional patterns
+*.bak
+*.backup
+*.old
+*.tmp
+nul
+CREDENTIALS.txt
+
+# PM2
+ecosystem.config.js
+
+# Cache
+.cache/
+.eslintcache
+
+# IDE specific
+.vscode/settings.json
+.idea/
+*.code-workspace
+
+# Test and report files
+test-*.js
+check-*.js
+*-test-report.md
+*TEST*.md
+*TEST*.txt
+test-report.json
+login-page-full.html
+CRITICAL_*.md
+PRODUCTION_*.md
+FINAL_*.md
+
+.vercel
